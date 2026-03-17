@@ -11,6 +11,9 @@ Soy un fan de los videojuegos interesado en aprender programacion para mejorar m
 ## Mensaje
 "Si tienes miedo, salta hacia adelante (metaforicamente)"
 
+## Enlaces
+Github : https://github.com/alexandercanario225
+Gmail : alexandercanario225@gmail.com
 
 <!--
 **alexandercanario225/alexandercanario225** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
