@@ -1,4 +1,16 @@
-## Hi there 👋
+## Hola, soy Alex Canario👋
+
+## Sobre mi
+Soy un fan de los videojuegos interesado en aprender programacion para mejorar mis conocimientos en tecnologia y optar por un empleo de programador, y tambien para aprender a crear videojuegos como proyecto personal.
+
+## Actualmente
+-Estudiante del bootcamp Generation
+-Actualmente aprendiendo a usar git y github
+-Proximamente aprendere Java
+
+## Mensaje
+"Si tienes miedo, salta hacia adelante (metaforicamente)"
+
 
 <!--
 **alexandercanario225/alexandercanario225** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
